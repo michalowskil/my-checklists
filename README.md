@@ -349,7 +349,7 @@ When reporting a problem, please include your **watch model**, **Zepp app versio
 
 ## Version
 
-Current app version: **3.0.0**.
+Current app version: **3.0.2**.
 
 **What’s new in 3.0.0**
 
